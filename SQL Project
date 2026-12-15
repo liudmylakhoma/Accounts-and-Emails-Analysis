@@ -1,4 +1,4 @@
--- 1: Збираємо статистику по створених акаунтах
+-- 1: Collecting statistics on created accounts
 
 
 WITH account_metrics AS (
@@ -20,7 +20,7 @@ GROUP BY 1, 2, 3, 4, 5
 ),
 
 
--- 2: Збираємо статистику по емейлах
+-- 2: Collecting email statistics
 
 
 email_metrics AS (
@@ -52,7 +52,7 @@ GROUP BY 1, 2, 3, 4, 5
 ),
 
 
--- 3: Записуємо дані про акаунти та листи в одну таблицю
+-- 3: Entering account and email data into a single table
 
 
 combined_data AS (
@@ -67,7 +67,7 @@ FROM email_metrics
 ),
 
 
--- 4: Вибираємо рядки з однаковими параметрами
+-- 4: Selecting rows with identical parameters
 
 
 final_metrics AS (
@@ -85,7 +85,7 @@ GROUP BY 1, 2, 3, 4, 5
 ),
 
 
--- 5: Рахуємо загальні підсумки по країні за весь час
+-- 5: Calculating the overall totals for the country for the entire period
 
 
 country_data AS (
@@ -96,7 +96,7 @@ FROM final_metrics
 ),
 
 
---6: Визначаємо рейтинг кожної країни
+--6: Determining each country's ranking
 
 
 rank_data AS (
@@ -107,7 +107,7 @@ FROM country_data
 )
 
 
---7: Фінал
+--7: The Final
 
 
 SELECT *
