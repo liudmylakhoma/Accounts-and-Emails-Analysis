@@ -2,8 +2,8 @@
 
 An end-to-end SQL data preparation and visualization project in **Google BigQuery** and **Looker Studio** designed to analyze new account signups and email campaign performance (sent, opened, clicked) across countries and user segments.
 
-Looker Studio Visualization link: https://datastudio.google.com/reporting/e53546e1-d49f-4415-b442-edf1a8eb44b9
 ---
+Looker Studio Visualization link: https://datastudio.google.com/reporting/e53546e1-d49f-4415-b442-edf1a8eb44b9
 
 ## Project Overview
 
