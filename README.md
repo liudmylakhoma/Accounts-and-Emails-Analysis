@@ -41,6 +41,7 @@ The final dataset was connected to Looker Studio to create an interactive dashbo
 
 **[Open the Interactive Dashboard](https://datastudio.google.com/reporting/e53546e1-d49f-4415-b442-edf1a8eb44b9)**
 
+
 The dashboard helps present the main results in a clear visual format and makes it easier to compare countries and monitor email activity over time.
 ---
 
