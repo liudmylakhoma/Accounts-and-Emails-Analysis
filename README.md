@@ -14,7 +14,7 @@ The main goal was to combine data from several tables, prepare it for analysis u
 ---
 ## Data Sources
 
-The project uses seven tables from the `data-analytics-mate.DA` dataset in Google BigQuery.
+The project uses seven tables from the dataset in Google BigQuery.
 
 | Table | Description |
 |---|---|
